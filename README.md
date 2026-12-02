@@ -1,2 +1,5 @@
 # nebula-mill
-Lightweight SQL utilities and helpers (nebula-mill)
+
+Lightweight `SQL` utilities maintained by @tegarfirmansyah22.
+
+- Focus: Building practical automation for small engineering teams.
